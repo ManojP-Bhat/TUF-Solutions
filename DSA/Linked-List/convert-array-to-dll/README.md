@@ -1,4 +1,4 @@
-# [Convert Array to Doubly Linked List](https://takeuforward.org/practice/dsa/convert-array-to-dll?source=strivers-a2z-dsa-sheet&category=fundamentals-doubly-ll)
+# [Convert Array to Doubly Linked List](https://takeuforward.org/practice/dsa/convert-array-to-dll?category=fundamentals-doubly-ll&source=strivers-a2z-dsa-sheet)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 
