@@ -1,4 +1,4 @@
-# [Sort a Linked List of 0's 1's and 2's](https://takeuforward.org/practice/dsa/sort-a-ll-of-0's-1's-and-2's?category=logic-building&source=strivers-a2z-dsa-sheet&solution=brute)
+# [Sort a Linked List of 0's 1's and 2's](https://takeuforward.org/practice/dsa/sort-a-ll-of-0's-1's-and-2's?source=strivers-a2z-dsa-sheet&category=logic-building)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 
