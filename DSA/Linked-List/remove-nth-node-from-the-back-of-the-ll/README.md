@@ -1,4 +1,4 @@
-# [Remove Nth node from the back of the LL](https://takeuforward.org/practice/dsa/remove-nth-node-from-the-back-of-the-ll?category=logic-building&source=strivers-a2z-dsa-sheet&solution=brute)
+# [Remove Nth node from the back of the LL](https://takeuforward.org/practice/dsa/remove-nth-node-from-the-back-of-the-ll?category=logic-building&source=strivers-a2z-dsa-sheet&solution=optimal)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 
