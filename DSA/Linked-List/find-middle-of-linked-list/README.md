@@ -1,4 +1,4 @@
-# [157. Find Middle of Linked ListPOTD](https://takeuforward.org/practice/dsa/find-middle-of-linked-list?solution=optimal)
+# [Find Middle of Linked List](https://takeuforward.org/practice/dsa/find-middle-of-linked-list?category=faqs--medium&source=strivers-a2z-dsa-sheet)
 
 ![Difficulty: Basic](https://img.shields.io/badge/Difficulty-Basic-22c55e?style=for-the-badge)
 
