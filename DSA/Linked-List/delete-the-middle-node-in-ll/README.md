@@ -1,4 +1,4 @@
-# [Delete the middle node in LL](https://takeuforward.org/practice/dsa/delete-the-middle-node-in-ll?category=faqs--medium&source=strivers-a2z-dsa-sheet)
+# [Delete the middle node in LL](https://takeuforward.org/practice/dsa/delete-the-middle-node-in-ll?category=faqs--medium&source=strivers-a2z-dsa-sheet&solution=optimal)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 
