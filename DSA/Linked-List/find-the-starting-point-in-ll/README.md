@@ -1,4 +1,4 @@
-# [Find the starting point in LL](https://takeuforward.org/practice/dsa/find-the-starting-point-in-ll?category=faqs--medium&source=strivers-a2z-dsa-sheet&solution=brute)
+# [Find the starting point in LL](https://takeuforward.org/practice/dsa/find-the-starting-point-in-ll?category=faqs--medium&source=strivers-a2z-dsa-sheet&solution=optimal)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 
