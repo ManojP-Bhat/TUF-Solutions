@@ -1,4 +1,4 @@
-# [Count all Digits of a Number](https://takeuforward.org/practice/dsa/count-all-digits-of-a-number?category=basic-maths&source=strivers-a2z-dsa-sheet)
+# [Count all Digits of a Number](https://takeuforward.org/practice/dsa/count-all-digits-of-a-number?category=basic-maths&source=strivers-a2z-dsa-sheet&solution=solution-1)
 
 ![Difficulty: Basic](https://img.shields.io/badge/Difficulty-Basic-22c55e?style=for-the-badge)
 
@@ -25,10 +25,6 @@ The number will have **no** leading zeroes, except when the number is **0** itse
 **Output:** 2
 
 **Explanation:** There are 2 digits in 14.
-
-### Example 3:
-
-<h3 class="ProblemPanel-module__qBixIa__sectionTitle mb-0!">Example 3:</h3>
 
 Still unsure what the problem is asking ?
 
