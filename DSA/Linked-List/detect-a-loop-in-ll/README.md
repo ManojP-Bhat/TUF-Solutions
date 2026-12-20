@@ -1,4 +1,4 @@
-# [Detect a loop in LL](https://takeuforward.org/practice/dsa/detect-a-loop-in-ll?category=faqs--medium&source=strivers-a2z-dsa-sheet&solution=brute)
+# [Detect a loop in LL](https://takeuforward.org/practice/dsa/detect-a-loop-in-ll?category=faqs--medium&source=strivers-a2z-dsa-sheet&solution=optimal)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 
