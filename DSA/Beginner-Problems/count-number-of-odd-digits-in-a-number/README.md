@@ -26,10 +26,6 @@ The number will have **no** leading zeroes, except when the number is **0** itse
 
 **Explanation:** The only odd digit in 25 is 5.
 
-### Example 3:
-
-<h3 class="ProblemPanel-module__qBixIa__sectionTitle mb-0!">Example 3:</h3>
-
 Still unsure what the problem is asking ?
 
 Let’s go through a few more examples, step by step, to make it clearer.
