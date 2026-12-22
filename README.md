@@ -30,7 +30,7 @@
 | 0012 | [716. Check if an Array Is Consecutive](./DSA/Arrays/check-if-an-array-is-consecutive) | [JAVA](./DSA/Arrays/check-if-an-array-is-consecutive/solution.java) | 🟢 Easy | `Arrays` | `2026-10-22` |
 | 0013 | [Check if LL is palindrome or not](./DSA/Linked-List/check-if-ll-is-palindrome-or-not) | [JAVA](./DSA/Linked-List/check-if-ll-is-palindrome-or-not/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-19` |
 | 0014 | [Check if the Array is Sorted I](./DSA/Beginner-Problems/check-if-the-array-is-sorted-i) | [JAVA](./DSA/Beginner-Problems/check-if-the-array-is-sorted-i/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-10-15` |
-| 0015 | [Check if the i-th bit is Set or Not](./DSA/Bit-Manipulation/check-if-the-i-th-bit-is-set-or-not) | [JAVA](./DSA/Bit-Manipulation/check-if-the-i-th-bit-is-set-or-not/solution.java) | 🟢 Easy | `Bit-Manipulation` | `2026-11-29` |
+| 0015 | [Check if the i-th bit is Set or Not](./DSA/Bit-Manipulation/check-if-the-i-th-bit-is-set-or-not) | [JAVA](./DSA/Bit-Manipulation/check-if-the-i-th-bit-is-set-or-not/solution.java) [CPP](./DSA/Bit-Manipulation/check-if-the-i-th-bit-is-set-or-not/solution.cpp) | 🟢 Easy | `Bit-Manipulation` | `2026-12-22` |
 | 0016 | [Check if the Number is Armstrong](./DSA/Beginner-Problems/check-if-the-number-if-armstrong) | [JAVA](./DSA/Beginner-Problems/check-if-the-number-if-armstrong/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-10-14` |
 | 0017 | [Check if there exists a subsequence with sum K](./DSA/Recursion/check-if-there-exists-a-subsequence-with-sum-k) | [JAVA](./DSA/Recursion/check-if-there-exists-a-subsequence-with-sum-k/solution.java) | 🟡 Medium | `Recursion` | `2026-11-13` |
 | 0018 | [Combination Sum](./DSA/Recursion/combination-sum) | [JAVA](./DSA/Recursion/combination-sum/solution.java) | 🟡 Medium | `Recursion` | `2026-11-15` |
@@ -114,7 +114,7 @@
 | 0096 | [Next Permutation](./DSA/Arrays/next-permutation) | [JAVA](./DSA/Arrays/next-permutation/solution.java) | 🟡 Medium | `Arrays` | `2026-10-20` |
 | 0097 | [Painter's Partition](./DSA/Binary-Search/painters-partition) | [JAVA](./DSA/Binary-Search/painters-partition/solution.java) | 🔴 Hard | `Binary-Search` | `2026-11-01` |
 | 0098 | [Palindrome Check](./DSA/Beginner-Problems/palindrome-check) | [JAVA](./DSA/Beginner-Problems/palindrome-check/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-10-16` |
-| 0099 | [Palindrome Number](./DSA/Beginner-Problems/palindrome-number) | [JAVA](./DSA/Beginner-Problems/palindrome-number/solution.java) [CPP](./DSA/Beginner-Problems/palindrome-number/solution.cpp) | 🟢 Easy | `Beginner-Problems` | `2026-12-22` |
+| 0099 | [Palindrome Number](./DSA/Beginner-Problems/palindrome-number) | [CPP](./DSA/Beginner-Problems/palindrome-number/solution.cpp) [JAVA](./DSA/Beginner-Problems/palindrome-number/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-22` |
 | 0100 | [Pascal's Triangle I](./DSA/Arrays/pascals-triangle-i) | [JAVA](./DSA/Arrays/pascals-triangle-i/solution.java) | 🟡 Medium | `Arrays` | `2026-10-17` |
 | 0101 | [Pascal's Triangle II](./DSA/Arrays/pascals-triangle-ii) | [JAVA](./DSA/Arrays/pascals-triangle-ii/solution.java) | 🟡 Medium | `Arrays` | `2026-10-17` |
 | 0102 | [Pascal's Triangle III](./DSA/Arrays/pascals-triangle-iii) | [JAVA](./DSA/Arrays/pascals-triangle-iii/solution.java) | 🟡 Medium | `Arrays` | `2026-10-17` |
