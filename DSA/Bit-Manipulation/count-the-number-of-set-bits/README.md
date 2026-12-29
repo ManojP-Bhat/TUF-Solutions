@@ -1,4 +1,4 @@
-# [Count the Number of Set Bits](https://takeuforward.org/practice/dsa/count-the-number-of-set-bits?source=strivers-a2z-dsa-sheet&category=bit-fundamentals&solution=optimal)
+# [Count the Number of Set Bits](https://takeuforward.org/practice/dsa/count-the-number-of-set-bits?category=bit-fundamentals&source=strivers-a2z-dsa-sheet&solution=brute)
 
 ![Difficulty: Basic](https://img.shields.io/badge/Difficulty-Basic-22c55e?style=for-the-badge)
 
