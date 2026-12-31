@@ -1,4 +1,4 @@
-# [Majority Element-I](https://takeuforward.org/practice/dsa/majority-element-i?category=faqs-medium&source=strivers-a2z-dsa-sheet&solution=optimal)
+# [Majority Element-I](https://takeuforward.org/practice/dsa/majority-element-i?source=commit-45)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 
