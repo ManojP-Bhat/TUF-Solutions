@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **210** | 61 | 131 | 18 | `2026-12-31` |
+| **211** | 61 | 132 | 18 | `2026-12-31` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (162)
+### DSA (163)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -179,6 +179,7 @@ POTD](./DSA/Strings/group-words-by-anagrams) | [JAVA](./DSA/Strings/group-words-
 | 0160 | [Union of two sorted arrays](./DSA/Arrays/union-of-two-sorted-arrays) | [JAVA](./DSA/Arrays/union-of-two-sorted-arrays/solution.java) | 🟡 Medium | `Arrays` | `2026-10-14` |
 | 0161 | [Upper Bound](./DSA/Binary-Search/upper-bound) | [JAVA](./DSA/Binary-Search/upper-bound/solution.java) | 🟡 Medium | `Binary-Search` | `2026-10-25` |
 | 0162 | [Valid Anagram](./DSA/Strings/valid-anagram) | [JAVA](./DSA/Strings/valid-anagram/solution.java) | 🟢 Easy | `Strings` | `2026-10-27` |
+| 0163 | [XOR of numbers in a given range](./DSA/Bit-Manipulation/xor-of-numbers-in-a-given-range) | [JAVA](./DSA/Bit-Manipulation/xor-of-numbers-in-a-given-range/solution.java) | 🟡 Medium | `Bit-Manipulation` | `2026-12-31` |
 
 ### SQL (36)
 
