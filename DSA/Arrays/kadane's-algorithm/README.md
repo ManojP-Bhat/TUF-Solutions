@@ -1,4 +1,4 @@
-# [Kadane's Algorithm](https://takeuforward.org/practice/dsa/kadane's-algorithm?category=faqs-medium&source=strivers-a2z-dsa-sheet&solution=optimal)
+# [Kadane's Algorithm](https://takeuforward.org/practice/dsa/kadane's-algorithm?source=commit-45)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 
