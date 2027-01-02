@@ -1,4 +1,4 @@
-# [Next Permutation](https://takeuforward.org/practice/dsa/next-permutation?category=faqs-medium&source=strivers-a2z-dsa-sheet&solution=optimal)
+# [Next Permutation](https://takeuforward.org/practice/dsa/next-permutation?source=commit-45)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 
@@ -18,7 +18,7 @@ More formally, if all the permutations of the array are sorted in lexicographica
 
 If such arrangement is not possible (i.e., the array is the last permutation), then rearrange it to the lowest possible order (i.e., sorted in ascending order).
 
-You must rearrange the numbers in-place and use only constant extra memory.
+The input array may contain duplicate elements. You must rearrange the numbers in-place and use only constant extra memory.
 
 ### Example 1:
 
