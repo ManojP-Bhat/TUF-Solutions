@@ -1,4 +1,4 @@
-# [Sort an array of 0's 1's and 2's](https://takeuforward.org/practice/dsa/sort-an-array-of-0's-1's-and-2's?category=faqs-medium&source=strivers-a2z-dsa-sheet&solution=optimal)
+# [Sort an array of 0's 1's and 2's](https://takeuforward.org/practice/dsa/sort-an-array-of-0's-1's-and-2's?source=commit-45)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 
