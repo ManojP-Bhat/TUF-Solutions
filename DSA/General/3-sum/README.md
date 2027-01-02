@@ -1,5 +1,4 @@
-# [21. 3 Sum
-POTD](https://takeuforward.org/practice/dsa/3-sum)
+# [3 Sum](https://takeuforward.org/practice/dsa/3-sum?source=commit-45)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 

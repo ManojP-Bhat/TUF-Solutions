@@ -16,7 +16,7 @@
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [3 Sum](./DSA/General/3-sum) | [JAVA](./DSA/General/3-sum/solution.java) | 🟡 Medium | `General` | `2026-11-19` |
+| 0001 | [3 Sum](./DSA/General/3-sum) | [JAVA](./DSA/General/3-sum/solution.java) | 🟡 Medium | `General` | `2027-01-02` |
 | 0002 | [4 Sum](./DSA/Arrays/4-sum) | [JAVA](./DSA/Arrays/4-sum/solution.java) | 🔴 Hard | `Arrays` | `2026-10-19` |
 | 0003 | [Group Words by Anagrams](./DSA/Hashing/active) | [JAVA](./DSA/Hashing/active/solution.java) | 🟡 Medium | `Hashing` | `2026-10-24` |
 | 0004 | [Add one to a number represented by LL](./DSA/Linked-List/add-one-to-a-number-represented-by-ll) | [JAVA](./DSA/Linked-List/add-one-to-a-number-represented-by-ll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-16` |
