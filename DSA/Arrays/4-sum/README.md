@@ -1,4 +1,4 @@
-# [4 Sum](https://takeuforward.org/practice/dsa/4-sum?category=faqs-medium&source=strivers-a2z-dsa-sheet&solution=optimal)
+# [4 Sum](https://takeuforward.org/practice/dsa/4-sum?source=commit-45)
 
 ![Difficulty: Pro](https://img.shields.io/badge/Difficulty-Pro-ef4444?style=for-the-badge)
 
